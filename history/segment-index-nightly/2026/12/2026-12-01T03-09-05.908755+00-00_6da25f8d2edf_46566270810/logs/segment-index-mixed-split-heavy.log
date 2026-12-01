@@ -1,0 +1,75 @@
+# JMH version: 1.37
+# VM version: JDK 21.0.13.1, OpenJDK 64-Bit Server VM, 21.0.13.1+2-LTS
+# VM invoker: /usr/lib/jvm/temurin-21-jdk-amd64/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 2 s each
+# Measurement: 5 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 20 threads (1 group; 4x "getWorkload", 16x "putWorkload" in each group), will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: org.hestiastore.benchmark.segmentindex.SegmentIndexMixedDrainBenchmark.partitionedIngestMixed
+# Parameters: (hotKeySpace = 256, workloadMode = splitHeavy)
+
+# Run progress: 0.00% complete, ETA 00:00:14
+# Fork: 1 of 1
+# Warmup Iteration   1: 629901.342 ops/s
+# Warmup Iteration   2: 947044.563 ops/s
+Iteration   1: 1040899.324 ops/s
+                 getWorkload: 994212.321 ops/s
+                 putWorkload: 46687.003 ops/s
+
+Iteration   2: 1025623.737 ops/s
+                 getWorkload: 976627.312 ops/s
+                 putWorkload: 48996.425 ops/s
+
+Iteration   3: 1031598.026 ops/s
+                 getWorkload: 982233.995 ops/s
+                 putWorkload: 49364.031 ops/s
+
+Iteration   4: 1047101.005 ops/s
+                 getWorkload: 997557.436 ops/s
+                 putWorkload: 49543.568 ops/s
+
+Iteration   5: 1044698.603 ops/s
+                 getWorkload: 994734.039 ops/s
+                 putWorkload: 49964.564 ops/s
+
+
+
+Result "org.hestiastore.benchmark.segmentindex.SegmentIndexMixedDrainBenchmark.partitionedIngestMixed":
+  1037984.139 ±(99.9%) 34989.067 ops/s [Average]
+  (min, avg, max) = (1025623.737, 1037984.139, 1047101.005), stdev = 9086.550
+  CI (99.9%): [1002995.072, 1072973.206] (assumes normal distribution)
+
+Secondary result "org.hestiastore.benchmark.segmentindex.SegmentIndexMixedDrainBenchmark.partitionedIngestMixed:getWorkload":
+  989073.021 ±(99.9%) 35086.993 ops/s [Average]
+  (min, avg, max) = (976627.312, 989073.021, 997557.436), stdev = 9111.981
+  CI (99.9%): [953986.027, 1024160.014] (assumes normal distribution)
+
+Secondary result "org.hestiastore.benchmark.segmentindex.SegmentIndexMixedDrainBenchmark.partitionedIngestMixed:putWorkload":
+  48911.118 ±(99.9%) 4971.969 ops/s [Average]
+  (min, avg, max) = (46687.003, 48911.118, 49964.564), stdev = 1291.205
+  CI (99.9%): [43939.149, 53883.088] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:00:18
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                                           (hotKeySpace)  (workloadMode)   Mode  Cnt        Score       Error  Units
+SegmentIndexMixedDrainBenchmark.partitionedIngestMixed                        256      splitHeavy  thrpt    5  1037984.139 ± 34989.067  ops/s
+SegmentIndexMixedDrainBenchmark.partitionedIngestMixed:getWorkload            256      splitHeavy  thrpt    5   989073.021 ± 35086.993  ops/s
+SegmentIndexMixedDrainBenchmark.partitionedIngestMixed:putWorkload            256      splitHeavy  thrpt    5    48911.118 ±  4971.969  ops/s
+
+Benchmark result is saved to /home/runner/work/_temp/benchmark-results/candidate/raw/segment-index-mixed-split-heavy.json
