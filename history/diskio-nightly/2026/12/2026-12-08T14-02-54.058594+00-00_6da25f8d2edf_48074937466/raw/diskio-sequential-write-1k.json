@@ -1,0 +1,56 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.hestiastore.benchmark.diskio.write.sequential.SequentialFileWritingBenchmark.writeSequentialFile",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 1,
+        "warmupTime" : "1 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 3,
+        "measurementTime" : "1 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "diskIoBufferSizeBytes" : "1024"
+        },
+        "primaryMetric" : {
+            "score" : 40.383328044871796,
+            "scoreError" : 51.27829796439513,
+            "scoreConfidence" : [
+                -10.894969919523334,
+                91.66162600926693
+            ],
+            "scorePercentiles" : {
+                "0.0" : 38.57632319230769,
+                "50.0" : 38.952030692307694,
+                "90.0" : 43.62163025,
+                "95.0" : 43.62163025,
+                "99.0" : 43.62163025,
+                "99.9" : 43.62163025,
+                "99.99" : 43.62163025,
+                "99.999" : 43.62163025,
+                "99.9999" : 43.62163025,
+                "100.0" : 43.62163025
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    38.952030692307694,
+                    43.62163025,
+                    38.57632319230769
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+
