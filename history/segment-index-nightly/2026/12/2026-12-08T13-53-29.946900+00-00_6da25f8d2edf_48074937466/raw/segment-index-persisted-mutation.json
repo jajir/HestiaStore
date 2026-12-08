@@ -1,0 +1,120 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.hestiastore.benchmark.segmentindex.SegmentIndexPersistedMutationBenchmark.deleteSync",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "flushBatchSize" : "256",
+            "seededKeyCount" : "75000",
+            "snappy" : "true",
+            "valueLength" : "64",
+            "walMode" : "sync"
+        },
+        "primaryMetric" : {
+            "score" : 3730.859747696053,
+            "scoreError" : 763.1070371283557,
+            "scoreConfidence" : [
+                2967.7527105676972,
+                4493.966784824409
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3418.653186180895,
+                "50.0" : 3776.0875341825536,
+                "90.0" : 3918.589733451382,
+                "95.0" : 3918.589733451382,
+                "99.0" : 3918.589733451382,
+                "99.9" : 3918.589733451382,
+                "99.99" : 3918.589733451382,
+                "99.999" : 3918.589733451382,
+                "99.9999" : 3918.589733451382,
+                "100.0" : 3918.589733451382
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    3776.0875341825536,
+                    3672.518747634532,
+                    3418.653186180895,
+                    3918.589733451382,
+                    3868.4495370309064
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.hestiastore.benchmark.segmentindex.SegmentIndexPersistedMutationBenchmark.putSync",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "flushBatchSize" : "256",
+            "seededKeyCount" : "75000",
+            "snappy" : "true",
+            "valueLength" : "64",
+            "walMode" : "sync"
+        },
+        "primaryMetric" : {
+            "score" : 4023.7347942321767,
+            "scoreError" : 374.55969666072053,
+            "scoreConfidence" : [
+                3649.1750975714563,
+                4398.294490892898
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3896.9504169796437,
+                "50.0" : 4022.104607006608,
+                "90.0" : 4169.177063882986,
+                "95.0" : 4169.177063882986,
+                "99.0" : 4169.177063882986,
+                "99.9" : 4169.177063882986,
+                "99.99" : 4169.177063882986,
+                "99.999" : 4169.177063882986,
+                "99.9999" : 4169.177063882986,
+                "100.0" : 4169.177063882986
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    4169.177063882986,
+                    4030.582887068766,
+                    4022.104607006608,
+                    3896.9504169796437,
+                    3999.8589962228784
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+
