@@ -1,0 +1,122 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.hestiastore.benchmark.segmentindex.SegmentIndexMultiSegmentGetBenchmark.getHitSync",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 1,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "keyCount" : "32768",
+            "maxKeysInSegment" : "1024",
+            "maxSegmentsInCache" : "3",
+            "snappy" : "true",
+            "valueLength" : "64",
+            "workingSetMode" : "cold"
+        },
+        "primaryMetric" : {
+            "score" : 263908.82389748015,
+            "scoreError" : 7290.277911558765,
+            "scoreConfidence" : [
+                256618.54598592137,
+                271199.1018090389
+            ],
+            "scorePercentiles" : {
+                "0.0" : 260728.38124663677,
+                "50.0" : 264215.34456712793,
+                "90.0" : 265667.67461660225,
+                "95.0" : 265667.67461660225,
+                "99.0" : 265667.67461660225,
+                "99.9" : 265667.67461660225,
+                "99.99" : 265667.67461660225,
+                "99.999" : 265667.67461660225,
+                "99.9999" : 265667.67461660225,
+                "100.0" : 265667.67461660225
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    264011.7464220498,
+                    264215.34456712793,
+                    264920.972634984,
+                    260728.38124663677,
+                    265667.67461660225
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.hestiastore.benchmark.segmentindex.SegmentIndexMultiSegmentGetBenchmark.getMissSync",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 1,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "keyCount" : "32768",
+            "maxKeysInSegment" : "1024",
+            "maxSegmentsInCache" : "3",
+            "snappy" : "true",
+            "valueLength" : "64",
+            "workingSetMode" : "cold"
+        },
+        "primaryMetric" : {
+            "score" : 3009576.8876570864,
+            "scoreError" : 53294.831392669985,
+            "scoreConfidence" : [
+                2956282.0562644163,
+                3062871.7190497564
+            ],
+            "scorePercentiles" : {
+                "0.0" : 2993331.0091709085,
+                "50.0" : 3005542.4365943656,
+                "90.0" : 3024386.0375848133,
+                "95.0" : 3024386.0375848133,
+                "99.0" : 3024386.0375848133,
+                "99.9" : 3024386.0375848133,
+                "99.99" : 3024386.0375848133,
+                "99.999" : 3024386.0375848133,
+                "99.9999" : 3024386.0375848133,
+                "100.0" : 3024386.0375848133
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    3024386.0375848133,
+                    3005542.4365943656,
+                    3023531.97842283,
+                    2993331.0091709085,
+                    3001092.976512517
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+
