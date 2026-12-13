@@ -1,0 +1,122 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.hestiastore.benchmark.segmentindex.SegmentIndexMultiSegmentGetBenchmark.getHitSync",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 1,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "keyCount" : "32768",
+            "maxKeysInSegment" : "1024",
+            "maxSegmentsInCache" : "3",
+            "snappy" : "true",
+            "valueLength" : "64",
+            "workingSetMode" : "hot"
+        },
+        "primaryMetric" : {
+            "score" : 4301136.8299453,
+            "scoreError" : 30801.46002508473,
+            "scoreConfidence" : [
+                4270335.369920215,
+                4331938.289970385
+            ],
+            "scorePercentiles" : {
+                "0.0" : 4287549.392329022,
+                "50.0" : 4302299.2798896115,
+                "90.0" : 4307130.647436005,
+                "95.0" : 4307130.647436005,
+                "99.0" : 4307130.647436005,
+                "99.9" : 4307130.647436005,
+                "99.99" : 4307130.647436005,
+                "99.999" : 4307130.647436005,
+                "99.9999" : 4307130.647436005,
+                "100.0" : 4307130.647436005
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    4307130.647436005,
+                    4302299.2798896115,
+                    4301767.547878896,
+                    4287549.392329022,
+                    4306937.282192964
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "org.hestiastore.benchmark.segmentindex.SegmentIndexMultiSegmentGetBenchmark.getMissSync",
+        "mode" : "thrpt",
+        "threads" : 4,
+        "forks" : 1,
+        "jvm" : "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "21.0.13.1",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.13.1+2-LTS",
+        "warmupIterations" : 2,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "keyCount" : "32768",
+            "maxKeysInSegment" : "1024",
+            "maxSegmentsInCache" : "3",
+            "snappy" : "true",
+            "valueLength" : "64",
+            "workingSetMode" : "hot"
+        },
+        "primaryMetric" : {
+            "score" : 5027025.527292548,
+            "scoreError" : 140991.34666053252,
+            "scoreConfidence" : [
+                4886034.180632016,
+                5168016.87395308
+            ],
+            "scorePercentiles" : {
+                "0.0" : 4976440.826288368,
+                "50.0" : 5031963.221662008,
+                "90.0" : 5077492.396273911,
+                "95.0" : 5077492.396273911,
+                "99.0" : 5077492.396273911,
+                "99.9" : 5077492.396273911,
+                "99.99" : 5077492.396273911,
+                "99.999" : 5077492.396273911,
+                "99.9999" : 5077492.396273911,
+                "100.0" : 5077492.396273911
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    5035125.618934514,
+                    5014105.573303937,
+                    5031963.221662008,
+                    4976440.826288368,
+                    5077492.396273911
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+
