@@ -18,13 +18,13 @@
         "main": {
           "latestPointerPath": "history/segment-index-nightly/latest-main.json",
           "sha": "6da25f8d2edfcb35fc090cb0bcf177026066b7a3",
-          "timestampUtc": "2026-12-25T09:48:48.722915+00:00"
+          "timestampUtc": "2026-12-26T09:20:38.915698+00:00"
         }
       },
       "latestChannel": "main",
       "latestPointerPath": "history/segment-index-nightly/latest-main.json",
       "sha": "6da25f8d2edfcb35fc090cb0bcf177026066b7a3",
-      "timestampUtc": "2026-12-25T09:48:48.722915+00:00"
+      "timestampUtc": "2026-12-26T09:20:38.915698+00:00"
     },
     "segment-index-pr-smoke": {
       "channels": {
