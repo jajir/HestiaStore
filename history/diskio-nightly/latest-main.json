@@ -1,12 +1,12 @@
 {
   "branch": "HEAD",
   "channel": "main",
-  "comparisonJsonPath": "history/diskio-nightly/2026/12/2026-12-27T09-55-17.007135+00-00_6da25f8d2edf_52089958715/comparison-vs-previous.json",
-  "comparisonMarkdownPath": "history/diskio-nightly/2026/12/2026-12-27T09-55-17.007135+00-00_6da25f8d2edf_52089958715/comparison-vs-previous.md",
+  "comparisonJsonPath": "history/diskio-nightly/2026/12/2026-12-28T10-54-54.484551+00-00_6da25f8d2edf_52278543736/comparison-vs-previous.json",
+  "comparisonMarkdownPath": "history/diskio-nightly/2026/12/2026-12-28T10-54-54.484551+00-00_6da25f8d2edf_52278543736/comparison-vs-previous.md",
   "prNumber": null,
   "profile": "diskio-nightly",
-  "runPath": "history/diskio-nightly/2026/12/2026-12-27T09-55-17.007135+00-00_6da25f8d2edf_52089958715",
+  "runPath": "history/diskio-nightly/2026/12/2026-12-28T10-54-54.484551+00-00_6da25f8d2edf_52278543736",
   "sha": "6da25f8d2edfcb35fc090cb0bcf177026066b7a3",
-  "summaryPath": "history/diskio-nightly/2026/12/2026-12-27T09-55-17.007135+00-00_6da25f8d2edf_52089958715/summary.json",
-  "timestampUtc": "2026-12-27T09:55:17.007135+00:00"
+  "summaryPath": "history/diskio-nightly/2026/12/2026-12-28T10-54-54.484551+00-00_6da25f8d2edf_52278543736/summary.json",
+  "timestampUtc": "2026-12-28T10:54:54.484551+00:00"
 }
