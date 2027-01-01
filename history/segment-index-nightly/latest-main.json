@@ -1,12 +1,12 @@
 {
   "branch": "HEAD",
   "channel": "main",
-  "comparisonJsonPath": "history/segment-index-nightly/2026/12/2026-12-31T10-05-09.033851+00-00_6da25f8d2edf_52944694795/comparison-vs-previous.json",
-  "comparisonMarkdownPath": "history/segment-index-nightly/2026/12/2026-12-31T10-05-09.033851+00-00_6da25f8d2edf_52944694795/comparison-vs-previous.md",
+  "comparisonJsonPath": "history/segment-index-nightly/2027/01/2027-01-01T10-36-13.279289+00-00_6da25f8d2edf_53126400025/comparison-vs-previous.json",
+  "comparisonMarkdownPath": "history/segment-index-nightly/2027/01/2027-01-01T10-36-13.279289+00-00_6da25f8d2edf_53126400025/comparison-vs-previous.md",
   "prNumber": null,
   "profile": "segment-index-nightly",
-  "runPath": "history/segment-index-nightly/2026/12/2026-12-31T10-05-09.033851+00-00_6da25f8d2edf_52944694795",
+  "runPath": "history/segment-index-nightly/2027/01/2027-01-01T10-36-13.279289+00-00_6da25f8d2edf_53126400025",
   "sha": "6da25f8d2edfcb35fc090cb0bcf177026066b7a3",
-  "summaryPath": "history/segment-index-nightly/2026/12/2026-12-31T10-05-09.033851+00-00_6da25f8d2edf_52944694795/summary.json",
-  "timestampUtc": "2026-12-31T10:05:09.033851+00:00"
+  "summaryPath": "history/segment-index-nightly/2027/01/2027-01-01T10-36-13.279289+00-00_6da25f8d2edf_53126400025/summary.json",
+  "timestampUtc": "2027-01-01T10:36:13.279289+00:00"
 }
